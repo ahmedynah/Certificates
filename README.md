@@ -80,7 +80,7 @@ This repository is an organized, version-controlled archive of my professional c
 - **Bachelor's Degree**
 - **McKinsey Forward Program** (Jul 2025)
 - **IEEE-HKN Mu Beta** membership (May 2019)
-- **ACPC** tenth-place contestant (competitive programming)
+- **ECPC** contestant (competitive programming)
 - **Invictus** certificate and additional honors and scholarship records
 
 ## Verifying Credentials
